@@ -1,0 +1,30 @@
+{
+  "locale": {
+    "font": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": [
+          "Inter"
+        ],
+        "$description": "Font family per locale. Persian: Estedad-VF, Arabic: Noto Sans Arabic, English: Inter."
+      }
+    },
+    "numerals": {
+      "set": {
+        "$type": "string",
+        "$value": "Latin",
+        "$description": "Digit set name for the locale. Persian and Arabic digits differ in 4, 5 and 6, so never reuse one for the other."
+      },
+      "digits": {
+        "$type": "string",
+        "$value": "0123456789",
+        "$description": "The ten digits for the locale, 0 to 9."
+      }
+    },
+    "dir": {
+      "$type": "string",
+      "$value": "LTR",
+      "$description": "Layout direction for this locale. Bound to the Direction variant property on component instances, so switching the Locale mode flips RTL/LTR."
+    }
+  }
+}

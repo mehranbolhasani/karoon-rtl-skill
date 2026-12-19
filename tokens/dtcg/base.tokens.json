@@ -1,0 +1,885 @@
+{
+  "neutral": {
+    "50": {
+      "$type": "color",
+      "$value": "#f7f8fa",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#eef0f3",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#dfe2e7",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#c8cdd5",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#9aa1ad",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#6f7785",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#555c69",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#404651",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#2b303a",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#1a1e26",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "950": {
+      "$type": "color",
+      "$value": "#0e1015",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "550": {
+      "$type": "color",
+      "$value": "#646b78",
+      "$description": "Tertiary text in Light mode. Passes 4.5:1 on bg/canvas and bg/subtle."
+    }
+  },
+  "brand": {
+    "50": {
+      "$type": "color",
+      "$value": "#e7f0fe",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#bfd7fc",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#98befa",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#71a5f8",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#4a8cf6",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#1a6df4",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#1d5ec8",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#16499c",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#0f3470",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#081f44",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "950": {
+      "$type": "color",
+      "$value": "#010a18",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    }
+  },
+  "success": {
+    "50": {
+      "$type": "color",
+      "$value": "#effaf3",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#d7f3e1",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#b1e6c6",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#80d3a4",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#4abb7f",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#279f63",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#1b814f",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#176641",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#155137",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#12432f",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "950": {
+      "$type": "color",
+      "$value": "#08261a",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    }
+  },
+  "warning": {
+    "50": {
+      "$type": "color",
+      "$value": "#fffbeb",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#fef3c7",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#fde68a",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#fcd34d",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#fbbf24",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#f59e0b",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#d97706",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#b45309",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#92400e",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#78350f",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "950": {
+      "$type": "color",
+      "$value": "#451a03",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    }
+  },
+  "danger": {
+    "50": {
+      "$type": "color",
+      "$value": "#fef2f2",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#fee2e2",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#fecaca",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#fca5a5",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#f87171",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#ef4444",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#dc2626",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#b91c1c",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#991b1b",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#7f1d1d",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "950": {
+      "$type": "color",
+      "$value": "#450a0a",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    }
+  },
+  "base": {
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "black": {
+      "$type": "color",
+      "$value": "#000000",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "scrim": {
+      "$type": "color",
+      "$value": "#0e101580",
+      "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+    },
+    "shadow": {
+      "6": {
+        "$type": "color",
+        "$value": "#0e10150f",
+        "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#0e10151a",
+        "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+      },
+      "18": {
+        "$type": "color",
+        "$value": "#0e10152e",
+        "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+      }
+    },
+    "shadow-dark": {
+      "40": {
+        "$type": "color",
+        "$value": "#00000066",
+        "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+      },
+      "50": {
+        "$type": "color",
+        "$value": "#00000080",
+        "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+      },
+      "60": {
+        "$type": "color",
+        "$value": "#00000099",
+        "$description": "Primitive value. Do not apply directly in designs or code; use the semantic tokens in the Color collection, which switch between Light and Dark."
+      }
+    }
+  },
+  "spacing": {
+    "0": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "No space. Use to reset a gap or padding explicitly."
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "2px. Hairline gaps, such as between a badge dot and its label."
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "4px. Tight gaps inside small controls and between stacked label and value."
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "8px. Gap between an icon and its label, and between related controls in a row."
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "12px. Inner padding of controls and gaps between items in a list or menu."
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "16px. Gap between form fields and padding of compact cards."
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "20px. Padding of cards, modals and drawers on mobile."
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "24px. Padding of cards, modals and drawers on desktop; gap between groups."
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "32px. Gap between sections inside a page."
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "40px. Gap between major sections on dense screens."
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "48px. Gap between major page sections."
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "64px. Section spacing on marketing pages; desktop page margin."
+    },
+    "7xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 80,
+        "unit": "px"
+      },
+      "$description": "80px. Large section spacing on marketing pages."
+    },
+    "8xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 96,
+        "unit": "px"
+      },
+      "$description": "96px. Hero and top-level section spacing on marketing pages."
+    }
+  },
+  "radius": {
+    "none": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "Square corners."
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "2px. Tiny marks such as a checkbox tick area or a progress bar end."
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "4px. Checkboxes, small badges and tags."
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "8px. Buttons, inputs, selects and other controls."
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "12px. Cards, dropdown menus and popovers."
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "16px. Modals, drawers and large cards."
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "20px. Large feature cards and mobile sheets."
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "24px. Large marketing cards and hero media."
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "32px. Decorative large containers."
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      },
+      "$description": "36px. Decorative large containers."
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "40px. Decorative large containers."
+    },
+    "7xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "44px. Device-like frames and very large containers."
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
+      "$description": "Pill and circle shapes: avatars, pill badges, switches, round icon buttons."
+    }
+  },
+  "size": {
+    "icon": {
+      "xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$description": "12px icons, inside small badges."
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "16px icons, inside sm and md controls and inline with Body/Small."
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "20px icons, the default for lg controls, navigation and list items."
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px icons, for standalone actions and empty states."
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "32px icons, for feature highlights and empty states."
+      }
+    },
+    "control": {
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "32px height of small buttons, inputs and selects."
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$description": "40px height of default buttons, inputs and selects."
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "48px height of large buttons and inputs, the default on mobile."
+      }
+    },
+    "touch-target": {
+      "$type": "dimension",
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "44px minimum tap area for any interactive element on touch screens."
+    }
+  },
+  "stroke": {
+    "thin": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$description": "1px default border width."
+    },
+    "medium": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "2px focus borders and selected outlines."
+    },
+    "thick": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "4px emphasis bars, such as the active indicator in navigation."
+    }
+  },
+  "font": {
+    "family": {
+      "base": {
+        "$type": "fontFamily",
+        "$value": "{locale.font.family}",
+        "$description": "Font family for the current locale (Estedad-VF, Noto Sans Arabic or Inter). Aliases locale/font/family, so it follows the Locale mode."
+      },
+      "latin": {
+        "$type": "fontFamily",
+        "$value": [
+          "Inter"
+        ],
+        "$description": "Latin script text (English labels, codes, shortcuts). Always Inter, independent of the Locale mode."
+      }
+    },
+    "size": {
+      "xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$description": "12px. Label/Small and Caption."
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$description": "14px. Body/Small, Label/Medium and Latin/Body/Small."
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "16px. Body/Medium and Label/Large."
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$description": "18px. Body/Large and Heading/H5."
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "20px. Heading/H4."
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px. Heading/H3."
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 30,
+          "unit": "px"
+        },
+        "$description": "30px. Heading/H2."
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$description": "36px. Heading/H1."
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "48px. Display/Large."
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "400. Body text and captions."
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500,
+        "$description": "500. Labels, buttons and H3 to H5."
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$description": "600. Display, H1 and H2, plus strong emphasis such as totals."
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$description": "700. Not used by the text styles; prefer size and color for hierarchy."
+      }
+    },
+    "line-height": {
+      "display-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 68,
+          "unit": "px"
+        },
+        "$description": "68px line height for Display/Large. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "h1": {
+        "$type": "dimension",
+        "$value": {
+          "value": 52,
+          "unit": "px"
+        },
+        "$description": "52px line height for Heading/H1. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "h2": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$description": "44px line height for Heading/H2. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "h3": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$description": "36px line height for Heading/H3. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "h4": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "32px line height for Heading/H4. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "h5": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$description": "28px line height for Heading/H5. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "body-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "32px line height for Body/Large. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "body-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$description": "28px line height for Body/Medium. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "body-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px line height for Body/Small and Latin/Body/Small. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "label-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px line height for Label/Large. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "label-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px line height for Label/Medium. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "label-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "20px line height for Label/Small. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      },
+      "caption": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "20px line height for Caption. Persian and Arabic need tall lines, about 1.6 to 1.8 times the size."
+      }
+    }
+  }
+}

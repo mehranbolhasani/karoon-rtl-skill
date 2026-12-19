@@ -1,0 +1,33 @@
+{
+  "layout": {
+    "frame-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1440,
+        "unit": "px"
+      },
+      "$description": "Screen width per breakpoint: 1440 desktop, 768 tablet, 390 mobile."
+    },
+    "columns": {
+      "$type": "number",
+      "$value": 12,
+      "$description": "Grid columns per breakpoint: 12, 8, 4."
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Gap between grid columns."
+    },
+    "margin": {
+      "$type": "dimension",
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "Outer page margin per breakpoint."
+    }
+  }
+}

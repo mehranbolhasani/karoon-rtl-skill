@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Karoon tokens test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Estedad:wght@400..700&family=Inter:wght@400..700&family=Noto+Sans+Arabic:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="karoon-tokens.css">
+<link rel="stylesheet" href="karoon-type.css">
+<style>
+  body { margin:0; background: var(--color-bg-canvas); color: var(--color-text-primary); font-family: var(--font-family-base); }
+  .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-2xl); padding: var(--spacing-3xl); }
+  .col { display:flex; flex-direction:column; gap: var(--spacing-lg); padding: var(--spacing-lg); background: var(--color-bg-canvas); border-radius: var(--radius-xl); }
+  .card { background: var(--color-bg-surface); border:var(--stroke-thin) solid var(--color-border-default); border-radius: var(--radius-lg); padding: var(--spacing-2xl); box-shadow: var(--shadow-sm); display:flex; flex-direction:column; gap: var(--spacing-lg); }
+  .row { display:flex; justify-content:space-between; gap: var(--spacing-sm); }
+  .muted { color: var(--color-text-secondary); }
+  .tert { color: var(--color-text-tertiary); }
+  .field { display:flex; flex-direction:column; gap: var(--spacing-xs); }
+  .input { height: var(--size-control-md); border:var(--stroke-thin) solid var(--color-border-default); border-radius: var(--radius-md); padding-inline: var(--spacing-md); display:flex; align-items:center; background: var(--color-bg-surface); color: var(--color-text-tertiary); }
+  .btn { height: var(--size-control-lg); border:0; border-radius: var(--radius-md); background: var(--color-action-primary-bg); color: var(--color-action-primary-text); font: inherit; display:flex; align-items:center; justify-content:center; gap: var(--spacing-sm); }
+  .badge { align-self:flex-start; padding: var(--spacing-2xs) var(--spacing-sm); border-radius: var(--radius-full); background: var(--color-feedback-success-bg); color: var(--color-feedback-success-text); }
+  hr { border:0; border-top: var(--stroke-thin) solid var(--color-border-subtle); width:100%; margin:0; }
+</style>
+</head>
+<body>
+<div class="grid" id="g"></div>
+<script>
+const copy = {
+  fa:{title:'پرداخت سفارش',sub:'سفارش شما ۲ قلم کالا دارد',items:[['قهوه دمی، ۲۵۰ گرم',1850000],['فیلتر کاغذی',240000]],ship:'ارسال',free:'رایگان',total:'جمع کل',email:'ایمیل',pay:'پرداخت',badge:'موجود',cur:'تومان',loc:'fa-IR'},
+  ar:{title:'إتمام الطلب',sub:'يحتوي طلبك على منتجين',items:[['قهوة مطحونة، ٢٥٠ غرام',85],['فلاتر ورقية',12]],ship:'الشحن',free:'مجاني',total:'الإجمالي',email:'البريد الإلكتروني',pay:'ادفع',badge:'متوفر',cur:'ر.س',loc:'ar-SA'},
+  en:{title:'Checkout',sub:'Your order has 2 items',items:[['Filter coffee, 250 g',18.5],['Paper filters',2.4]],ship:'Shipping',free:'Free',total:'Total',email:'Email',pay:'Pay',badge:'In stock',cur:'€',loc:'en-GB'}
+};
+const g=document.getElementById('g');
+for (const [lang,c] of Object.entries(copy)) for (const theme of ['light','dark']) {
+  const col=document.createElement('section'); col.className='col'; col.lang=lang; col.dir= lang==='en'?'ltr':'rtl'; if(theme==='dark') col.dataset.theme="dark"; else col.dataset.theme="light";
+  const nf=new Intl.NumberFormat(c.loc, lang==="en"?{minimumFractionDigits:2}:{});
+  const money=v=> lang==='en'? c.cur+nf.format(v) : nf.format(v)+' '+c.cur;
+  const sum=c.items.reduce((a,b)=>a+b[1],0);
+  col.innerHTML=`<div class="card"><span class="badge text-label-sm">${c.badge}</span><h1 class="text-h3" style="margin:0">${c.title}</h1><p class="text-body-sm muted" style="margin:0">${c.sub}</p>
+  ${c.items.map(i=>`<div class="row text-body-md"><span>${i[0]}</span><span class="tabular-nums">${money(i[1])}</span></div>`).join('')}
+  <div class="row text-body-sm muted"><span>${c.ship}</span><span>${c.free}</span></div><hr>
+  <div class="row text-label-lg"><span>${c.total}</span><span class="tabular-nums">${money(sum)}</span></div>
+  <div class="field"><label class="text-label-md">${c.email}</label><div class="input text-body-md" dir="ltr">name@example.com</div></div>
+  <button class="btn text-label-lg">${c.pay} <span class="icon-directional" aria-hidden="true">→</span></button>
+  <span class="text-caption tert"><bdi dir="ltr">#KRN-20417</bdi></span></div>`;
+  g.appendChild(col);
+}
+</script>
+</body></html>

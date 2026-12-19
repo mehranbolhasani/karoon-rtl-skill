@@ -1,0 +1,112 @@
+/* Karoon text styles as classes. Needs karoon-tokens.css (or karoon-tailwind.css). */
+
+.text-display-lg {  /* Display/Large */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--font-line-height-display-lg);
+}
+
+.text-h1 {  /* Heading/H1 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--font-line-height-h1);
+}
+
+.text-h2 {  /* Heading/H2 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--font-line-height-h2);
+}
+
+.text-h3 {  /* Heading/H3 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-h3);
+}
+
+.text-h4 {  /* Heading/H4 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-h4);
+}
+
+.text-h5 {  /* Heading/H5 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-h5);
+}
+
+.text-body-lg {  /* Body/Large */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-body-lg);
+}
+
+.text-body-md {  /* Body/Medium */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-body-md);
+}
+
+.text-body-sm {  /* Body/Small */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-body-sm);
+}
+
+.text-label-lg {  /* Label/Large */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-label-lg);
+}
+
+.text-label-md {  /* Label/Medium */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-label-md);
+}
+
+.text-label-sm {  /* Label/Small */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-label-sm);
+}
+
+.text-caption {  /* Caption */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-caption);
+}
+
+.text-latin-body-sm {  /* Latin/Body/Small */
+  font-family: var(--font-family-latin);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-body-sm);
+}
+
+/* Persian and Arabic: no letter spacing, no italic, no uppercase. */
+:lang(fa), :lang(ar) {
+  letter-spacing: 0;
+  font-style: normal;
+  text-transform: none;
+}
+
+/* Numbers that must line up (prices, tables). */
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+/* Mirror directional icons (arrows, chevrons) in RTL only. */
+.icon-directional:dir(rtl) { transform: scaleX(-1); }

@@ -1,0 +1,314 @@
+{
+  "color": {
+    "bg": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{neutral.950}",
+        "$description": "Page background behind all surfaces. Use on the root frame of a screen."
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{neutral.900}",
+        "$description": "Default surface for cards, tables, inputs, drawers and modals sitting on the canvas."
+      },
+      "surface-raised": {
+        "$type": "color",
+        "$value": "{neutral.800}",
+        "$description": "Floating surfaces above other content: dropdown menus, popovers, tooltips with light style, toasts."
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{neutral.800}",
+        "$description": "Quiet fill for hover rows, secondary panels, table headers and grouped sections inside a surface."
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{neutral.700}",
+        "$description": "Stronger neutral fill for skeletons, progress tracks, disabled-looking chips and dividers drawn as fills."
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{neutral.50}",
+        "$description": "Inverted surface for dark-on-light emphasis, such as a tooltip or a dark promo band. Pair with color/text/inverse."
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{base.scrim}",
+        "$description": "Semi-transparent scrim behind modals and drawers."
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{neutral.50}",
+        "$description": "Main text: headings, body copy, values in tables and inputs."
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{neutral.300}",
+        "$description": "Supporting text: descriptions, helper text, table secondary columns, inactive tabs."
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{neutral.400}",
+        "$description": "Least prominent readable text: placeholders, timestamps, captions, metadata. Still meets 4.5:1 on surface."
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{neutral.600}",
+        "$description": "Text in disabled controls only. Not for content that must be read."
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{neutral.900}",
+        "$description": "Text on color/bg/inverse."
+      },
+      "on-brand": {
+        "$type": "color",
+        "$value": "{neutral.950}",
+        "$description": "Text and icons on brand-colored fills such as the primary button or a brand badge."
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{brand.300}",
+        "$description": "Inline links inside body text."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{brand.300}",
+        "$description": "Brand-colored text that is not a link: active nav item, selected tab label, highlighted values."
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{neutral.700}",
+        "$description": "Default borders and dividers: inputs, cards, table rows."
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{neutral.800}",
+        "$description": "Faint dividers inside a surface, such as between list items."
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{neutral.500}",
+        "$description": "High-emphasis borders: checkbox and radio outlines, segmented control frames."
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{brand.400}",
+        "$description": "Border of a focused input or control."
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{neutral.300}",
+        "$description": "Border of an input or control in its hover state."
+      },
+      "focus-ring": {
+        "$type": "color",
+        "$value": "{brand.700}",
+        "$description": "Outer focus ring around focused controls, used with the Focus/Ring effect style."
+      }
+    },
+    "brand": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand.400}",
+        "$description": "Brand accent for small solid marks: selected checkbox, switch on, progress fill, active indicators."
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand.950}",
+        "$description": "Light brand tint for selected rows, selected menu items and brand badges."
+      }
+    },
+    "action": {
+      "primary": {
+        "bg": {
+          "$type": "color",
+          "$value": "{brand.400}",
+          "$description": "Primary button fill, default state."
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{brand.300}",
+          "$description": "Primary button fill on hover."
+        },
+        "bg-pressed": {
+          "$type": "color",
+          "$value": "{brand.200}",
+          "$description": "Primary button fill when pressed."
+        },
+        "bg-disabled": {
+          "$type": "color",
+          "$value": "{neutral.700}",
+          "$description": "Fill of any solid button when disabled."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{neutral.950}",
+          "$description": "Label and icon color on the primary button."
+        }
+      },
+      "secondary": {
+        "bg": {
+          "$type": "color",
+          "$value": "{brand.900}",
+          "$description": "Secondary (tinted) button fill, default state."
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{brand.800}",
+          "$description": "Secondary button fill on hover."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{brand.200}",
+          "$description": "Label and icon color on the secondary button."
+        },
+        "bg-pressed": {
+          "$type": "color",
+          "$value": "{brand.700}",
+          "$description": "Secondary button fill when pressed."
+        }
+      },
+      "destructive": {
+        "bg": {
+          "$type": "color",
+          "$value": "{danger.400}",
+          "$description": "Destructive button fill (delete, remove), default state. Label uses color/text/on-brand."
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{danger.300}",
+          "$description": "Destructive button fill on hover."
+        },
+        "bg-pressed": {
+          "$type": "color",
+          "$value": "{danger.200}",
+          "$description": "Destructive button fill when pressed."
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "bg": {
+          "$type": "color",
+          "$value": "{success.950}",
+          "$description": "Tinted background for success (paid, completed, saved): alerts, soft badges, highlighted rows."
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{success.800}",
+          "$description": "Border of success alerts and outlined success badges."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{success.300}",
+          "$description": "Text and icons for success messages on a success bg or on a surface."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": "{success.400}",
+          "$description": "Solid success color for status dots, solid badges and icons. Text on it uses color/text/on-brand."
+        }
+      },
+      "warning": {
+        "bg": {
+          "$type": "color",
+          "$value": "{warning.950}",
+          "$description": "Tinted background for warning (pending, needs attention): alerts, soft badges, highlighted rows."
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{warning.800}",
+          "$description": "Border of warning alerts and outlined warning badges."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{warning.300}",
+          "$description": "Text and icons for warning messages on a warning bg or on a surface."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": "{warning.400}",
+          "$description": "Solid warning color for status dots, solid badges and icons. Text on it uses color/feedback/warning/on-solid."
+        },
+        "on-solid": {
+          "$type": "color",
+          "$value": "{warning.950}",
+          "$description": "Text and icons on color/feedback/warning/solid, which is too light for white text."
+        }
+      },
+      "danger": {
+        "bg": {
+          "$type": "color",
+          "$value": "{danger.950}",
+          "$description": "Tinted background for error and destructive states (failed, overdue, invalid input): alerts, soft badges, highlighted rows."
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{danger.800}",
+          "$description": "Border of danger alerts and outlined danger badges."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{danger.300}",
+          "$description": "Text and icons for danger messages on a danger bg or on a surface."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": "{danger.400}",
+          "$description": "Solid danger color for status dots, solid badges and icons. Text on it uses color/text/on-brand."
+        }
+      },
+      "info": {
+        "bg": {
+          "$type": "color",
+          "$value": "{brand.950}",
+          "$description": "Tinted background for neutral information (tips, notices): alerts, soft badges, highlighted rows."
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{brand.800}",
+          "$description": "Border of info alerts and outlined info badges."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{brand.300}",
+          "$description": "Text and icons for info messages on a info bg or on a surface."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": "{brand.400}",
+          "$description": "Solid info color for status dots, solid badges and icons. Text on it uses color/text/on-brand."
+        }
+      }
+    },
+    "icon": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$description": "Default icon color. Aliases color/text/primary. Bound to every icon vector so a lost override falls back to a themed color."
+      }
+    },
+    "shadow": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{base.shadow-dark.40}",
+        "$description": "Shadow color for Shadow/XS and Shadow/SM."
+      },
+      "default": {
+        "$type": "color",
+        "$value": "{base.shadow-dark.50}",
+        "$description": "Shadow color for Shadow/MD."
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{base.shadow-dark.60}",
+        "$description": "Shadow color for Shadow/LG and Shadow/XL."
+      }
+    }
+  }
+}
