@@ -41,7 +41,7 @@ Tailwind v4: `@import "tailwindcss";` then `@import "./karoon-tailwind.css";` an
   new Intl.DateTimeFormat('ar-SA-u-ca-islamic', { dateStyle: 'long' }).format(date); // Hijri
   ```
   Persian currency after the number: `۱٬۲۵۰٬۰۰۰ تومان`. Amounts get `font-variant-numeric: tabular-nums` (`.tabular-nums`).
-- **Isolation:** `<bdi>` around user content and Latin runs, `<bdi dir="ltr">` around `+12%`, order IDs and masked card numbers. Inputs for email, URL, phone, IBAN, OTP and codes get `dir="ltr"`; they still sit on the start edge with the other fields.
+- **Isolation:** `<bdi>` around user content and Latin runs, `<bdi dir="ltr">` around `+12%`, order IDs and masked card numbers. Inputs for email, URL, phone, IBAN, OTP and codes get `dir="ltr"` and start from the left. Name, address and other free-text inputs keep the page direction (right in RTL); never `dir="auto"` on an input or textarea.
 - **Persian and Arabic text:** `karoon-type.css` already sets letter spacing 0, no italic and no uppercase for `:lang(fa)` and `:lang(ar)`. Don't add `uppercase`, `italic`, `tracking-*` or `font-bold` to them.
 - **Weights:** 400 body, 500 labels, buttons and small headings, 600 for display and large headings. No 700.
 - **Components:** rebuild them from their Figma descriptions in `components.md`, with the same sizes (controls 32, 40, 48), states (hover, pressed, focus ring with `--focus-ring`, disabled, loading, error) and radius (`--radius-md` on controls, `--radius-lg` to `--radius-xl` on cards).

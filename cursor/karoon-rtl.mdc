@@ -21,7 +21,7 @@ Rules for building Persian, Arabic and English interfaces that read as correct r
 3. **Mirror the whole layout, not the text.** Sidebar and logo on the start side (right in RTL), primary action first from the start edge, back arrow pointing right in RTL. Never `transform: scaleX(-1)` a container. English is built LTR, not flipped.
 4. **Mirror only directional icons:** arrows, chevrons, back, forward, undo, redo, reply, send. Keep play, clock, check, search, phone, download and logos as they are.
 5. **One digit set per screen, matched to the locale:** Persian ۰۱۲۳۴۵۶۷۸۹, Arabic ٠١٢٣٤٥٦٧٨٩, English 0123456789. They differ in 4, 5 and 6, so never reuse one for the other. Format with `Intl.NumberFormat('fa-IR' | 'ar-SA' | 'en-GB')`, never by hand. Codes, IDs, card numbers and OTPs stay Latin in every locale.
-6. **Isolate Latin and numbers inside RTL text.** `<bdi>` for user content and Latin runs, `<bdi dir="ltr">` for `+12%` and `#KR-10482`, `dir="ltr"` on email, URL, phone, IBAN and code inputs (they still sit on the start edge).
+6. **Isolate Latin and numbers inside RTL text.** `<bdi>` for user content and Latin runs, `<bdi dir="ltr">` for `+12%` and `#KR-10482`, `dir="ltr"` on email, URL, phone, IBAN and code inputs, which start from the left. Name and other free-text inputs keep the page direction (right in RTL); never `dir="auto"` on an input.
 7. **Persian and Arabic type:** letter spacing 0, no italic, no uppercase, no fake bold, line height about 1.75 for body text. Use a family drawn for the script: Karoon uses Estedad for Persian, Noto Sans Arabic for Arabic and Inter for English.
 8. **Script spelling:** Arabic punctuation `، ؛ ؟`, Persian `ی` and `ک` (not Arabic `ي` `ك`), half-spaces (ZWNJ) in Persian compounds like `می‌شود`. Arabic written by a model gets flagged for a native speaker's review.
 9. **Calendars and money follow the locale:** Jalali for Persian (`fa-IR-u-ca-persian`), Hijri or the market's civil calendar for Arabic, Gregorian for English. Persian currency goes after the number: `۱٬۲۵۰٬۰۰۰ تومان`.
@@ -81,8 +81,9 @@ These rules win over visual preferences. They come from the RTL Guidelines in th
 - **Signed numbers and changes** (`+12%`, `−3`) go in `<bdi dir="ltr">`. Otherwise the sign jumps to the far side and reads `12%+`.
 - **A string that starts with a digit needs a right-to-left mark (U+200F) in front of it**, or the number jumps to the far end. Example: a date range like `‏۲۴ تا ۳۰ مهر`. Karoon's Locale strings already carry it. In code, keep the mark or set `dir="rtl"` on the element.
 - **Latin runs inside RTL lines need a left-to-right mark (U+200E)** to hold their order. Examples: a masked card number `•••• ۴۴۱۷`, an order ID `#KR-10482`, digit groups in OTP or phone fields. Arabic-Indic digits are bidi-RTL by default and need this more often than Persian digits.
-- **Inputs for email, URL, phone, IBAN and codes stay `dir="ltr"` with `text-align: end`.** They read left to right but sit on the right edge with the other fields.
-- **User-typed content** (names, titles, search queries) goes in `<bdi>`, which picks its direction from its first strong letter. Put `dir="auto"` on an inline element, never on a table cell or block.
+- **Inputs for email, URL, phone, IBAN and codes are `dir="ltr"` and start from the left in every locale.** Don't set `text-align: end` or `right` on them; the field box still lines up with the other fields.
+- **Free-text inputs** (name, address, notes, search) keep the page direction, so in RTL they start from the right. Never put `dir="auto"` on an `<input>` or `<textarea>`: while it is empty it turns LTR and the caret and placeholder jump to the left.
+- **User-typed content** (names, titles, search queries) goes in `<bdi>`, which picks its direction from its first strong letter. Put `dir="auto"` on an inline element, never on a table cell, a block or a form input.
 
 ### Script care (Persian and Arabic)
 - **Letter spacing is always 0,** at every size, display headlines included. Tracking pulls joined letters apart.
@@ -166,7 +167,7 @@ Tailwind v4: `@import "tailwindcss";` then `@import "./karoon-tailwind.css";` an
   new Intl.DateTimeFormat('ar-SA-u-ca-islamic', { dateStyle: 'long' }).format(date); // Hijri
   ```
   Persian currency after the number: `۱٬۲۵۰٬۰۰۰ تومان`. Amounts get `font-variant-numeric: tabular-nums` (`.tabular-nums`).
-- **Isolation:** `<bdi>` around user content and Latin runs, `<bdi dir="ltr">` around `+12%`, order IDs and masked card numbers. Inputs for email, URL, phone, IBAN, OTP and codes get `dir="ltr"`; they still sit on the start edge with the other fields.
+- **Isolation:** `<bdi>` around user content and Latin runs, `<bdi dir="ltr">` around `+12%`, order IDs and masked card numbers. Inputs for email, URL, phone, IBAN, OTP and codes get `dir="ltr"` and start from the left. Name, address and other free-text inputs keep the page direction (right in RTL); never `dir="auto"` on an input or textarea.
 - **Persian and Arabic text:** `karoon-type.css` already sets letter spacing 0, no italic and no uppercase for `:lang(fa)` and `:lang(ar)`. Don't add `uppercase`, `italic`, `tracking-*` or `font-bold` to them.
 - **Weights:** 400 body, 500 labels, buttons and small headings, 600 for display and large headings. No 700.
 - **Components:** rebuild them from their Figma descriptions (see Karoon Free components), with the same sizes (controls 32, 40, 48), states (hover, pressed, focus ring with `--focus-ring`, disabled, loading, error) and radius (`--radius-md` on controls, `--radius-lg` to `--radius-xl` on cards).
