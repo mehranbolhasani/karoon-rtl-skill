@@ -45,8 +45,9 @@ These rules win over visual preferences. They come from the RTL Guidelines in th
 - **Signed numbers and changes** (`+12%`, `−3`) go in `<bdi dir="ltr">`. Otherwise the sign jumps to the far side and reads `12%+`.
 - **A string that starts with a digit needs a right-to-left mark (U+200F) in front of it**, or the number jumps to the far end. Example: a date range like `‏۲۴ تا ۳۰ مهر`. Karoon's Locale strings already carry it. In code, keep the mark or set `dir="rtl"` on the element.
 - **Latin runs inside RTL lines need a left-to-right mark (U+200E)** to hold their order. Examples: a masked card number `•••• ۴۴۱۷`, an order ID `#KR-10482`, digit groups in OTP or phone fields. Arabic-Indic digits are bidi-RTL by default and need this more often than Persian digits.
-- **Inputs for email, URL, phone, IBAN and codes stay `dir="ltr"` with `text-align: end`.** They read left to right but sit on the right edge with the other fields.
-- **User-typed content** (names, titles, search queries) goes in `<bdi>`, which picks its direction from its first strong letter. Put `dir="auto"` on an inline element, never on a table cell or block.
+- **Inputs for email, URL, phone, IBAN and codes are `dir="ltr"` and start from the left in every locale.** Don't set `text-align: end` or `right` on them; the field box still lines up with the other fields.
+- **Free-text inputs** (name, address, notes, search) keep the page direction, so in RTL they start from the right. Never put `dir="auto"` on an `<input>` or `<textarea>`: while it is empty it turns LTR and the caret and placeholder jump to the left.
+- **User-typed content** (names, titles, search queries) goes in `<bdi>`, which picks its direction from its first strong letter. Put `dir="auto"` on an inline element, never on a table cell, a block or a form input.
 
 ## Script care (Persian and Arabic)
 - **Letter spacing is always 0,** at every size, display headlines included. Tracking pulls joined letters apart.
